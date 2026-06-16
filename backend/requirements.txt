@@ -1,0 +1,36 @@
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# Environment Variables
+python-dotenv
+
+# Authentication
+python-jose[cryptography]
+passlib[bcrypt]
+
+# Data Validation
+pydantic
+email-validator
+
+# API Requests
+httpx
+requests
+
+# Date & Time Utilities
+python-dateutil
+
+# AI Ready
+openai
+
+# Development
+pytest
+
+# Optional Future Features
+pandas
+numpy
+scikit-learn
